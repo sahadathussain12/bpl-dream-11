@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Virat Kohli",
+    "country": "India",
+    "type": "Batsman",
+    "rating": 95,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 1500000,
+    "image": "https://i.ibb.co.com/350p9Mp5/images.webp"
+  },
+  {
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "type": "Batsman",
+    "rating": 93,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1400000,
+    "image": "https://i.ibb.co.com/g0dQqSB/licensed-image.webp"
+  },
+  {
+    "name": "Ben Stokes",
+    "country": "England",
+    "type": "All-rounder",
+    "rating": 92,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 1600000,
+    "image": "https://i.ibb.co.com/kV1BPybb/licensed-image-1.webp"
+  },
+  {
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "type": "Batsman",
+    "rating": 91,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1350000,
+    "image": "https://i.ibb.co.com/dsnjGG62/images-1.webp"
+  },
+  {
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "type": "All-rounder",
+    "rating": 94,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Left-arm orthodox",
+    "price": 1450000,
+    "image": "https://i.ibb.co.com/zW1mtmhm/images-2.webp"
+  },
+  {
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "type": "Bowler",
+    "rating": 90,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 1300000,
+    "image": "https://i.ibb.co.com/v4WtwkZG/licensed-image-2.webp"
+  },
+  {
+    "name": "Joe Root",
+    "country": "England",
+    "type": "Batsman",
+    "rating": 89,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm offbreak",
+    "price": 1250000,
+    "image": "https://i.ibb.co.com/zVqFN1NG/licensed-image-3.webp"
+  },
+  {
+    "name": "David Warner",
+    "country": "Australia",
+    "type": "Batsman",
+    "rating": 88,
+    "batStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm legbreak",
+    "price": 1200000,
+    "image": "https://i.ibb.co.com/YF4VQdGB/download.webp"
+  },
+  {
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "type": "Bowler",
+    "rating": 91,
+    "batStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm legbreak googly",
+    "price": 1400000,
+    "image": "https://i.ibb.co.com/tMLW1w3g/images-3.webp"
+  }
+]
